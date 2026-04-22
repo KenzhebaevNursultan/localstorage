@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>7 Домашних Заданий</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="tasks">
+        <article class="task-card">
+          <header class="task-head">
+            <span class="task-number">01</span>
+            <h2 class="task-title">Приветствие</h2>
+          </header>
+
+          <div class="panel greeting-panel">
+            <h3 class="hero-title">Привет, незнакомец!</h3>
+            <input type="text" id="hw1-name" placeholder="Введите имя" />
+            <button id="hw1-greet" class="primary-btn">Поздороваться</button>
+            <p id="hw1-output" class="hint-line"></p>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <header class="task-head">
+            <span class="task-number">02</span>
+            <h2 class="task-title">Лайк / Дизлайк</h2>
+          </header>
+
+          <div class="panel">
+            <p class="mini-copy">Понравился ли курс?</p>
+            <div class="action-row">
+              <button id="hw2-like" class="primary-btn">👍 Лайк</button>
+              <button id="hw2-dislike" class="ghost-btn">👎 Дизлайк</button>
+            </div>
+            <div class="stats-row">
+              <div class="stat-box">
+                <span>Лайки</span>
+                <strong id="hw2-like-count">0</strong>
+              </div>
+              <div class="stat-box">
+                <span>Дизлайки</span>
+                <strong id="hw2-dislike-count">0</strong>
+              </div>
+            </div>
+            <button id="hw2-reset" class="subtle-btn">Сбросить</button>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <header class="task-head">
+            <span class="task-number">03</span>
+            <h2 class="task-title">Список дел</h2>
+          </header>
+
+          <div class="panel">
+            <div class="inline-row">
+              <input type="text" id="hw3-input" placeholder="Новое дело" />
+              <button id="hw3-add" class="primary-btn compact-btn">+</button>
+            </div>
+            <ul id="hw3-list" class="stack-list"></ul>
+            <p id="hw3-empty" class="hint-line">Дел пока нет</p>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <header class="task-head">
+            <span class="task-number">04</span>
+            <h2 class="task-title">Карточка профиля</h2>
+          </header>
+
+          <div class="panel split-panel">
+            <div class="form-stack">
+              <input type="text" id="hw4-name" placeholder="Имя" />
+              <input type="text" id="hw4-city" placeholder="Город" />
+              <input type="number" id="hw4-age" placeholder="Возраст" min="1" max="120" />
+              <div class="action-row">
+                <button id="hw4-save" class="primary-btn">Сохранить</button>
+                <button id="hw4-clear" class="ghost-btn">Очистить</button>
+              </div>
+            </div>
+
+            <div class="profile-preview">
+              <div class="avatar" id="hw4-avatar">?</div>
+              <strong id="hw4-preview-name">—</strong>
+              <span id="hw4-preview-city">🏙 —</span>
+              <span id="hw4-preview-age">🎂 —</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="task-card">
+          <header class="task-head">
+            <span class="task-number">05</span>
+            <h2 class="task-title">Заметки</h2>
+          </header>
+
+          <div class="panel">
+            <input type="text" id="hw6-title" placeholder="Заголовок" />
+            <textarea id="hw6-body" placeholder="Текст заметки"></textarea>
+            <div class="action-row notes-row">
+              <button id="hw6-add" class="primary-btn">Добавить</button>
+              <span id="hw6-count" class="counter-pill">0</span>
+            </div>
+            <div id="hw6-list" class="notes-list"></div>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
